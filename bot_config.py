@@ -1,0 +1,2 @@
+BOT_TOKEN = "8412594170:AAGw4J4qSxxDD0AbOFJ-Uz8uuJkv9xa-61U"
+BOT_USERNAME = "@lionvideo_bot"

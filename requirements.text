@@ -1,0 +1,4 @@
+python-telegram-bot==20.3
+yt-dlp==2024.10.16
+tinydb==4.8.0
+moviepy==1.0.3
